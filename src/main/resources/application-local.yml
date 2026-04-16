@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/transaction_aggregation
+    username: postgres
+    password: postgres
+  jpa:
+    show-sql: false
+
+jwt:
+  secret: local-dev-secret-must-be-at-least-32-characters-long
+  expiry-hours: 1
+
+sentry:
+  dsn: ""
+  environment: local
+
+logging:
+  level:
+    za.co.capitecbank: DEBUG
